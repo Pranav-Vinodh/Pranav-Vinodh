@@ -9,7 +9,7 @@
 
 [![Profile Views](https://komarev.com/ghpvc/?username=Pranav-Vinodh&label=Profile%20Views&color=38BDF8&style=flat-square)](https://github.com/Pranav-Vinodh)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pranav-vinodh/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=nextdotjs&logoColor=white)](https://professional-portfolio-pranav-vinodh.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=nextdotjs&logoColor=white)](https://pranavvinodh.vercel.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Pranav-Vinodh)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:prnv2005@gmail.com)
 
