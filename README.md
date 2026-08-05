@@ -3,6 +3,11 @@
 # Hi there, I'm Pranav Vinodh 👋
 ### AI/ML Researcher & Full-Stack Engineer
 
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Share+Tech+Mono&pause=1000&color=38BDF8&center=true&vcenter=true&width=600&lines=Carnegie+Mellon+University+Researcher;Computer+Vision+%26+Few-Shot+Domain+Adaptation;LLM+Alignment+(DPO%2FGRPO)+%26+VRAM+Optimization;Full-Stack+Next.js+16+%26+React+Developer" alt="Typing SVG" />
+</p>
+
+[![Profile Views](https://komarev.com/ghpvc/?username=Pranav-Vinodh&label=Profile%20Views&color=38BDF8&style=flat-square)](https://github.com/Pranav-Vinodh)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pranav-vinodh/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=nextdotjs&logoColor=white)](https://professional-portfolio-pranav-vinodh.vercel.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Pranav-Vinodh)
@@ -16,10 +21,10 @@
 
 I am a B.Tech Information Technology student at **NITK Surathkal** (CGPA: 8.55) specializing in **Computer Vision**, **Domain Adaptation**, **LLM Fine-tuning & Alignment**, and **Full-Stack AI Web Applications**.
 
-- 🔬 **Research Assistant @ Xu Lab, Carnegie Mellon University (CMU)** — Working on Few-Shot Cryo-ET subtomogram classification & Hierarchical Domain Adaptation.
-- 🧪 **Research Intern @ VIDA Lab, NTU Singapore** — Building dataset curation & LLM instruction synthesis pipelines for text-to-infographic generation.
+- 🔬 **Research Assistant @ Xu Lab, Carnegie Mellon University (CMU)** — Few-Shot Cryo-ET subtomogram classification & Hierarchical Domain Adaptation.
+- 🧪 **Research Intern @ VIDA Lab, NTU Singapore** — Dataset curation & LLM instruction synthesis pipelines for text-to-infographic generation.
 - 🤖 **CV & LLM Research Intern @ HALE Lab, NITK** — Fine-tuning 9B & 35B parameter LLMs using DPO, GRPO, and multi-GPU VRAM optimization.
-- 🏢 **ML Developer @ IRIS NITK** — Deploying production ML models (Sentiment Analysis, LLaMA-7B placement summarizer) for 7,000+ staff and students.
+- 🏢 **ML Developer @ IRIS NITK** — Production ML models (Sentiment Analysis, LLaMA-7B placement summarizer) for 7,000+ staff and staff.
 
 ---
 
@@ -65,15 +70,20 @@ I am a B.Tech Information Technology student at **NITK Surathkal** (CGPA: 8.55) 
 
 ---
 
-### 📊 GitHub Stats
+### 📊 GitHub Stats & Contribution Analytics
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Pranav-Vinodh&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=tokyonight" alt="GitHub Stats" width="48%" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pranav-Vinodh&layout=compact&langs_count=8&hide_border=true&theme=tokyonight" alt="Top Languages" width="48%" />
 </p>
 
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Pranav-Vinodh&theme=tokyonight&hide_border=true" alt="Streak Stats" width="48%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Pranav-Vinodh&hide_border=true&theme=react-dark" alt="Activity Graph" width="48%" />
+</p>
+
 ---
 
 <p align="center">
-  <sub>Connect with me via <a href="https://www.linkedin.com/in/pranav-vinodh/">LinkedIn</a> or check out my <a href="https://professional-portfolio-pranav-vinodh.vercel.app/">Live Portfolio</a>.</sub>
+  <sub>Connect with me via <a href="https://www.linkedin.com/in/pranav-vinodh/">LinkedIn</a> or explore my <a href="https://professional-portfolio-pranav-vinodh.vercel.app/">Live Portfolio Website</a>.</sub>
 </p>
