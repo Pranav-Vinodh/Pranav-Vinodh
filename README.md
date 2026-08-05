@@ -1,177 +1,79 @@
-<!-- HEADER BANNER -->
-<p align="center">
-  <img src="banner.png" alt="Futuristic AI/ML Banner" width="100%">
-</p>
+<div align="center">
 
-<!-- TITLE & TYPING SVG -->
-<h1 align="center">Hi 👋, I'm Pranav Vinodh</h1>
-<h3 align="center">💻 Machine Learning Research Assistant | Computer Vision & NLP Enthusiast</h3>
+# Hi there, I'm Pranav Vinodh 👋
+### AI/ML Researcher & Full-Stack Engineer
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=9F7AEA&width=500&lines=Machine+Learning+Research+Assistant;Computer+Vision+%26+NLP+Enthusiast;Reinforcement+Learning+Explorer;Always+learning+new+things" alt="Typing SVG" />
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pranav-vinodh/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=nextdotjs&logoColor=white)](https://professional-portfolio-pranav-vinodh.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Pranav-Vinodh)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:prnv2005@gmail.com)
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/pranav-vinodh/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://github.com/Pranav-Vinodh"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <a href="mailto:prnv2005@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-</p>
+</div>
 
 ---
 
-## 🔮 About Me
+### 👨‍💻 About Me
 
-I am a passionate **Machine Learning Developer & Research Assistant** dedicated to pushing boundaries in **Computer Vision**, **Natural Language Processing**, and **Reinforcement Learning**. I specialize in automated visual layout generation, biomedical imaging datasets, and integrating AI into large-scale enterprise systems.
+I am a B.Tech Information Technology student at **NITK Surathkal** (CGPA: 8.55) specializing in **Computer Vision**, **Domain Adaptation**, **LLM Fine-tuning & Alignment**, and **Full-Stack AI Web Applications**.
 
-### 🗺️ Research & Projects Mindmap
-
-```mermaid
-graph TD
-    PV[Pranav Vinodh] --> CV[Computer Vision]
-    PV --> NLP[Natural Language Processing]
-    PV --> RL[Reinforcement Learning]
-    
-    %% Reinforcement Learning
-    RL --> Lunar[Lunar Lander Agent]
-    style Lunar fill:#4A154B,stroke:#9F7AEA,stroke-width:2px,color:#fff
-    
-    %% Computer Vision
-    CV --> Bio[Biomedical Imaging]
-    CV --> Info[Infographic Generation]
-    CV --> Gest[Gesture Recognition]
-    
-    Bio --> Cryo1[3D Cryo-ET Clustering @ MBZUAI]
-    Bio --> Cryo2[High-Throughput Cryo-EM @ CMU]
-    Info --> NTU[Diffusion Layouts @ NTU]
-    Gest --> Tetris[Vision Kinect Tetris]
-    
-    style Cryo1 fill:#2C1B4D,stroke:#9F7AEA,stroke-width:1px,color:#fff
-    style Cryo2 fill:#2C1B4D,stroke:#9F7AEA,stroke-width:1px,color:#fff
-    style NTU fill:#2C1B4D,stroke:#9F7AEA,stroke-width:1px,color:#fff
-    style Tetris fill:#2C1B4D,stroke:#9F7AEA,stroke-width:1px,color:#fff
-
-    %% NLP
-    NLP --> IRIS[IRIS NITK ERP Modules]
-    NLP --> SQL[NL-to-SQL Systems]
-    NLP --> Gen[Poetry Text Gen]
-    
-    IRIS --> Prof[Profanity & Sentiment]
-    IRIS --> Summar[LLaMA-7B Summarizer]
-    style Prof fill:#1A365D,stroke:#3182CE,stroke-width:1px,color:#fff
-    style Summar fill:#1A365D,stroke:#3182CE,stroke-width:1px,color:#fff
-    style SQL fill:#1A365D,stroke:#3182CE,stroke-width:1px,color:#fff
-    style Gen fill:#1A365D,stroke:#3182CE,stroke-width:1px,color:#fff
-
-    %% Nodes Styling
-    classDef default fill:#1E1E2E,stroke:#303030,color:#CDD6F4;
-    class PV fill:#9F7AEA,stroke:#7F9CF5,color:#fff,stroke-width:3px;
-```
+- 🔬 **Research Assistant @ Xu Lab, Carnegie Mellon University (CMU)** — Working on Few-Shot Cryo-ET subtomogram classification & Hierarchical Domain Adaptation.
+- 🧪 **Research Intern @ VIDA Lab, NTU Singapore** — Building dataset curation & LLM instruction synthesis pipelines for text-to-infographic generation.
+- 🤖 **CV & LLM Research Intern @ HALE Lab, NITK** — Fine-tuning 9B & 35B parameter LLMs using DPO, GRPO, and multi-GPU VRAM optimization.
+- 🏢 **ML Developer @ IRIS NITK** — Deploying production ML models (Sentiment Analysis, LLaMA-7B placement summarizer) for 7,000+ staff and students.
 
 ---
 
-## 🏢 Experience  
+### 💼 Experience
 
-### 🎓 Research Intern — **VIDA Lab, NTU**  
-📅 *Jul 2025 – Present* · 📍 Singapore · *Remote*  
-- Automating **infographic understanding & generation** with LLMs + diffusion models.  
-- Large-scale dataset curation + semantic/stylistic pattern analysis.  
-- AI-assisted infographic design → reusable, code-based visualization templates.  
+- **Carnegie Mellon University (Xu Lab)** | *Researcher* `(May 2026 – Present)`
+  - Developed Hierarchical Domain Adaptation frameworks for few-shot Cryo-ET subtomogram classification on Swin3D backbones.
+  - Achieved **+6.05% gain** in 3-shot classification accuracy across low-shot target datasets (Noble & Qiang).
 
-### 🧪 Summer Research Intern — **MBZUAI**  
-📅 *May 2025 – Jul 2025* · 📍 Abu Dhabi, UAE  
-- Built **semi-supervised clustering** for 3D Cryo-ET tomograms.  
-- Engineered modular **PyTorch pipelines** for feature extraction + label refinement.  
-- Improved **clustering fidelity & downstream subtomogram classification**.  
+- **Nanyang Technological University (VIDA Lab)** | *Research Intern* `(Jul 2025 – Present)`
+  - Constructed aligned image-structured instruction pairs for infographic diffusion pretraining (published on Kaggle, cited in *InfoAffect 2025*).
+  - Synthesized 50 papers across IEEE VIS, TVCG, and ACM CHI for automated infographic generation strategies.
 
-### 🔬 Research Assistant — **Xulab, Carnegie Mellon University**  
-📅 *Oct 2024 – Feb 2025* · 📍 Pittsburgh, USA · *Remote*  
-- Advanced ML methods for **Cryo-EM/ET biomedical imaging**.  
-- Developed reconstruction pipelines using **CryoSPARC, EMAN2, Warp**.  
-- Automated **high-throughput tomogram analysis** for structure discovery.  
+- **NITK Surathkal (HALE Lab)** | *Computer Vision & LLM Research Intern* `(May 2026 – Jul 2026)`
+  - Fine-tuned Ornith 9B & 35B parameter LLMs, improving downstream task accuracy by **24%** and cutting alignment compute costs by **50%** (DPO/GRPO).
+  - Reduced peak VRAM consumption by **40%** across 100+ evaluation pipelines via custom 2D tensor auto-scaling.
 
-### ⚙️ Machine Learning Developer — **IRIS, NITK**  
-📅 *Sep 2024 – Present* · 📍 Mangaluru, India  
-- Deployed ML modules into **IRIS ERP** (7,000+ users).  
-- Built **profanity detection + sentiment analysis** systems.  
-- Created **summarization tool** for 10+ years of placement data with LLaMA-7B.  
-- Designing **Natural Language → SQL Query system** for company data analysis.  
+- **Mohamed bin Zayed University of AI (MBZUAI)** | *Summer Research Intern* `(May 2025 – Jul 2025)`
+  - Designed semi-supervised deep clustering for 3D Cryo-ET tomograms combining YOPO feature extraction with GMMs.
+
+- **IRIS, NITK** | *Machine Learning Developer* `(Sep 2024 – Present)`
+  - Deployed production ML modules into university ERP serving 7,000+ staff and staff.
 
 ---
 
-## 🚀 Projects  
+### 🚀 Key Projects
 
-<table>
-  <tr>
-    <td>
-      <a href="https://github.com/Vishy70/Vision-Kinect"><b>🎮 Vision Kinect</b></a><br>
-      Hands-free <b>Tetris game</b> driven by real-time gesture detection utilizing YOLOv5.
-    </td>
-    <td>
-      <a href="https://github.com/Pranav-Vinodh/Movie-Recommender-systems"><b>🎥 Movie Recommender Systems</b></a><br>
-      Collaborative & content-based filtering algorithms to suggest customized media paths.
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/Pranav-Vinodh/Natural-Language-Processing"><b>✍️ Irish Poem Generator</b></a><br>
-      LSTM-based deep neural network for natural-sounding poetry text generation.
-    </td>
-    <td>
-      <a href="https://github.com/Pranav-Vinodh/lunar-lander"><b>🌕 Lunar Lander RL</b></a><br>
-      Deep Reinforcement Learning agent solving OpenAI Gym’s Lunar Lander environment.
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2">
-      <b>🔍 Anomaly Detection Suite</b><br>
-      Advanced ML techniques for automated outlier discovery and noise filtering in structured datasets.
-    </td>
-  </tr>
-</table>
+- **[Full-Stack AI Developer Platform](https://github.com/Pranav-Vinodh/Professional-Portfolio)** — Serverless Next.js 16 + React 19 portfolio with interactive CLI shell and sub-50ms page transitions.
+- **[Hierarchical Cryo-ET Domain Adaptation](https://github.com/Pranav-Vinodh/cryot-et-nshot)** — Few-shot subtomogram classification framework using Swin3D, STN, MMD, and CORAL losses.
+- **[Twinscribe / Infographics LLM & Diffusion Pipeline](https://github.com/Pranav-Vinodh/NTU-Research)** — Automated step-wise instruction synthesis and dataset curation for infographic generation.
+- **[Vision Kinect](https://github.com/Pranav-Vinodh/Vision-Kinect)** — Hands-free Tetris game driven by real-time gesture recognition using YOLOv5 and OpenCV (<15ms latency).
+- **[Imagined Risk](https://github.com/Pranav-Vinodh/imagined-risk)** — Geometric world models and multi-view vision-language RL for autonomous driving perception.
+- **[3D CNN Video Classification](https://github.com/Pranav-Vinodh/video-classification-3d-cnn-pytorch)** — Spatio-temporal action recognition engine in PyTorch.
 
 ---
 
-## 🛠️ Tech Stack & Tooling
+### 🛠️ Technical Arsenal
 
-| Category | Technologies / Frameworks / Tools |
-| :--- | :--- |
-| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
-| **AI / Deep Learning** | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![HuggingFace](https://img.shields.io/badge/%F0%9F%A4%97-Hugging%20Face-yellow?style=flat-square) ![ScikitLearn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white) |
-| **Web & Frameworks** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) |
-| **DevOps & Cloud** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white) ![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white) |
+- **Languages:** Python, C++, C, JavaScript, TypeScript, Java, HTML/CSS
+- **Full-Stack & Web:** Next.js 16, React.js, Tailwind CSS, Node.js, FastAPI, REST/Serverless APIs, tRPC
+- **AI / ML / CV:** PyTorch, TensorFlow, LLM Alignment (DPO, GRPO), Stable Diffusion, Swin3D, YOLOv5, OpenCV, HuggingFace
+- **Tools & Infra:** Git, Docker, Linux, MLflow, EMAN2, CryoSPARC, Kaggle, LaTeX
 
 ---
 
-## 📊 Stats & Insights
+### 📊 GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Pranav-Vinodh&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=tokyonight" alt="GitHub Stats" width="48%" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pranav-Vinodh&layout=compact&langs_count=8&hide_border=true&theme=tokyonight" alt="Top Languages" width="48%" />
 </p>
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Pranav-Vinodh&theme=tokyonight&hide_border=true" alt="Streak Stats" width="48%" />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Pranav-Vinodh&hide_border=true&theme=react-dark" alt="Activity Graph" width="48%" />
-</p>
-
----
-
-## 🎓 Education
-
-*   🎓 **B.Tech. in Information Technology** — NIT Karnataka (2023 – Present)  
-    *CGPA: **8.54/10***  
-*   🏫 **High School Diploma** — Gems United Indian School, Abu Dhabi (2021 – 2023)  
-    *Grade: **95%***  
-
----
-
-## 📜 Certifications
-
-*   🧠 **Supervised Machine Learning** — *Stanford University (Coursera)*  
-*   🔗 **Advanced Learning Algorithms** — *Stanford University (Coursera)*  
-*   📈 **Unsupervised Learning, Recommenders & RL** — *Stanford University (Coursera)*  
 
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Pranav-Vinodh&label=Profile%20views&color=805AD5&style=flat-square" alt="profile views" />
+  <sub>Connect with me via <a href="https://www.linkedin.com/in/pranav-vinodh/">LinkedIn</a> or check out my <a href="https://professional-portfolio-pranav-vinodh.vercel.app/">Live Portfolio</a>.</sub>
 </p>
