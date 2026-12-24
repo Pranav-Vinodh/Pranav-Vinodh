@@ -27,7 +27,8 @@ I'm a final-year **B.Tech IT** student at **NITK Surathkal** (`8.6 / 10`, May 20
 
 1. **Bridging the Synthetic-to-Real Gap with Hierarchical Adaptation for Few-Shot Cryo-ET Subtomogram Classification** — *ACCV 2026 Workshop (TrustFMI, Poster)* · [arXiv:2609.14097](https://arxiv.org/abs/2609.14097)
 2. **Answer Correction with Verifiable Rewards: A Gemma-Family Study of Multi-View Driving QA** — *AAAI 2027 Workshop (GSR-VLM, Poster)* · [arXiv:2611.00828](https://arxiv.org/abs/2611.00828)
-3. **Fewer Tokens, More Answers: Verifiable-Reward Tuning of an Ornith-Style VLM for Multi-View Driving QA** — *In review, AAAI 2027 Workshops* · [arXiv:2611.00833](https://arxiv.org/abs/2611.00833)
+3. **Fewer Tokens, Same Answers: Verifiable-Reward Compression and Overthinking Mitigation in Multi-View Driving QA** — *AAAI 2027 Workshop (MultiRobust)* · [arXiv:2611.00833](https://arxiv.org/abs/2611.00833) · [Acceptance PDF](https://drive.google.com/file/d/1kX2bb_RMU7fdN_oqOm4RhnsD0HyLDVgL/view?usp=drivesdk)
+4. **E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation** — *Preprint (Under review, EACL 2027 SRW)* · [arXiv:2612.39410](https://arxiv.org/abs/2612.39410)
 
 ### 🔬 Experience & Projects
 
