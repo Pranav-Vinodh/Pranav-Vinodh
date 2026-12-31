@@ -119,7 +119,11 @@ I'm a final-year **B.Tech IT** student at **NITK Surathkal** (`8.6 / 10`, May 20
 
 <!-- CONTRIB_GRAPH:START -->
 <p align="center">
-  <img src="https://ghchart.rshah.org/0ea5e9/Pranav-Vinodh" alt="Pranav-Vinodh's GitHub Contribution Chart" width="95%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pranav-Vinodh/Pranav-Vinodh/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Pranav-Vinodh/Pranav-Vinodh/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Pranav-Vinodh/Pranav-Vinodh/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
 </p>
 <!-- CONTRIB_GRAPH:END -->
 
@@ -128,6 +132,6 @@ I'm a final-year **B.Tech IT** student at **NITK Surathkal** (`8.6 / 10`, May 20
 <p align="center">
   <sub>Always happy to chat about VLMs, GPU kernels, or open source — drop an email or connect on <a href="https://www.linkedin.com/in/pranav-vinodh/">LinkedIn</a>!</sub><br />
   <!-- LAST_UPDATED:START -->
-<sub>Auto-updated every 6 hours by GitHub Actions · Last synced: **2026-12-31 05:04 UTC**</sub>
+<sub>Auto-updated every 6 hours by GitHub Actions · Last synced: **2026-12-31 14:12 UTC**</sub>
 <!-- LAST_UPDATED:END -->
 </p>
